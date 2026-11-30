@@ -37,6 +37,11 @@ h2 {
     margin-top: 2rem;
 }
 
+h3 {
+    font-size: 1.2rem;
+    margin-top: 1.5rem;
+}
+
 /* Header och footer */
 header, footer {
     background-color: var(--ljus);
@@ -46,7 +51,7 @@ header, footer {
 
 /* Radlängd */
 main {
-    max-width: 65ch;
+    max-width: 60ch;
     margin: 0 auto;
     padding: 1rem;
 }
@@ -91,7 +96,7 @@ blockquote {
     font-style: italic;
 }
 
-cite {
+.portratt figcaption {
     display: block;
     margin-top: 0.5rem;
     font-style: normal;
